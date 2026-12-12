@@ -16,3 +16,4 @@ MonoBehaviour:
   title: Chess
   description: "\u041D\u0430\u0431\u043E\u0440 \u0438\u0437 32 \u0448\u0430\u0445\u043C\u0430\u0442\u043D\u044B\u0445 \u0444\u0438\u0433\u0443\u0440"
   icon: {fileID: -4421537415268300880, guid: 0ac14a36d7f7a7249a5bf91df6e0e32c, type: 3}
+  unlockRecipes: []

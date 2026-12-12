@@ -10,8 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9b4cd2dc1f556224e97802959acf5799, type: 3}
-  m_Name: Sharpening
+  m_Name: SharpeningCraft
   m_EditorClassIdentifier: Assembly-CSharp::CraftRecipe
+  recipeId: Sharpening
   inputA: {fileID: 11400000, guid: fcb968267cc7c294ea32389f0e269454, type: 2}
   inputB: {fileID: 11400000, guid: ba189f1e6d39fd945a2d5dc33e045bcf, type: 2}
   result: {fileID: 11400000, guid: 4f2daeceddba197448dcaf6454a9a66f, type: 2}

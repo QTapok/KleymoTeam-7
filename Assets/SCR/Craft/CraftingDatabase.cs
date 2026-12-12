@@ -19,21 +19,21 @@ public class CraftingDatabase : MonoBehaviour
 
         foreach (var r in recipes)
         {
-            // Проверяем совпадение предметов
+            //Проверка совпадения предметов
             if ((r.inputA == a && r.inputB == b) ||
                 (r.inputA == b && r.inputB == a))
             {
-                // И проверяем, выучен ли этот рецепт
-                if (DialogueFlags.HasRecipe(r.recipeId))
-                {
+                //И проверяем, выучен ли этот рецепт
+                //if (DialogueFlags.HasRecipe(r.recipeId))
+                //{
                     return r;
-                }
-                else
-                {
-                    // Если предметы подходят, но рецепт не выучен
-                    DebugLogger.Log($"[DB] Игрок еще не знает рецепт для: {a.title} + {b.title}");
-                    return null;
-                }
+                //}
+                //else
+                //{
+                //    //Если предметы подходят, но рецепт не выучен
+                //    DebugLogger.Log($"[DB] Игрок еще не знает рецепт для: {a.title} + {b.title}");
+                //    return null;
+                //}
             }
         }
         return null;

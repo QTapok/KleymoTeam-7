@@ -1,5 +1,4 @@
-﻿// InventorySlot.cs
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
@@ -9,6 +8,7 @@ public class InventorySlot : MonoBehaviour,
     private ItemData item;
     private static GameObject dragGhost;
     private static ItemData draggedItem;
+    public static ItemData DraggedItem => draggedItem;
 
     private void Start()
     {
@@ -18,7 +18,7 @@ public class InventorySlot : MonoBehaviour,
 
     public void Init(ItemData data) => item = data;
 
-    // ---------- Клики ----------
+    //Клики
     public void OnPointerClick(PointerEventData eventData)
     {
         DebugLogger.Log($"[Slot] OnPointerClick: button={eventData.button}, item={item?.title}");
@@ -35,7 +35,7 @@ public class InventorySlot : MonoBehaviour,
         }
     }
 
-    // ---------- Drag ----------
+    //Drag
     public void OnBeginDrag(PointerEventData eventData)
     {
         DebugLogger.Log($"[Slot] OnBeginDrag: {item.title}");
@@ -81,21 +81,38 @@ public class InventorySlot : MonoBehaviour,
     {
         DebugLogger.Log($"[Slot] OnEndDrag: draggedItem = {(draggedItem != null ? draggedItem.title : "NULL")}");
 
+        // === ВЗАИМОДЕЙСТВИЕ С 2D-МИРОМ ПРИ ДРОПЕ ===
+        if (draggedItem != null && Camera.main != null)
+        {
+            Vector2 worldPoint = Camera.main.ScreenToWorldPoint(eventData.position);
+            Collider2D hitCollider = Physics2D.OverlapPoint(worldPoint);
+
+            if (hitCollider != null)
+            {
+                // Проверяем стену
+                WallProgression wall = hitCollider.GetComponent<WallProgression>();
+                if (wall != null)
+                {
+                    wall.TryInteract(draggedItem);
+                }
+
+            }
+        }
+
         if (dragGhost != null)
         {
             Destroy(dragGhost);
             dragGhost = null;
         }
-
         draggedItem = null;
     }
 
-    // ---------- Drop ----------
+    //Drop
     public void OnDrop(PointerEventData eventData)
     {
         DebugLogger.Log($"[Slot] OnDrop вызван! draggedItem = {(draggedItem != null ? draggedItem.title : "NULL")}, item = {(item != null ? item.title : "NULL")}");
 
-        // Сразу уничтожаем ghost — drag завершен
+        //Сразу уничтожаем ghost
         if (dragGhost != null)
         {
             Destroy(dragGhost);
@@ -116,12 +133,9 @@ public class InventorySlot : MonoBehaviour,
 
         if (Inventory.Instance.TryCombine(draggedItem, item, out ItemData result))
         {
-            DebugLogger.Log($"Скрафчено: {result.title}");
+            DebugLogger.Log($"Созданно: {result.title}");
         }
-        else
-        {
-            DebugLogger.Log("Рецепт не найден");
-        }
+        else {DebugLogger.Log("Рецепт не найден");}
 
         draggedItem = null;
     }

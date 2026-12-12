@@ -43,12 +43,10 @@ public class DialogueUI : MonoBehaviour
         currentDialogue = data;
         panel.SetActive(true);
         ShowNode(0);
-
     }
 
     public void Close()
     {
-
         panel.SetActive(false);
         currentDialogue = null;
     }
@@ -268,13 +266,9 @@ public class DialogueUI : MonoBehaviour
             willText.text = "" + PlayerStats.Will;
         if (fatigueText != null)
             fatigueText.text = "" + PlayerStats.Fatigue;
-
         if (healthText != null)
             healthText.text = "" + PlayerStats.Health;
         if (hungryText != null)
             hungryText.text = "" + PlayerStats.Hungry;
-
-
-
     }
 }

@@ -8,6 +8,8 @@ public class SaveManager : MonoBehaviour
 {
     public static SaveManager Instance { get; private set; }
 
+    public static event System.Action OnDataApplied;
+
     [Header("—сылки")]
     [SerializeField] private ItemDataBase itemDatabase;
     [SerializeField] private string gameSceneName = "Game";
@@ -194,6 +196,8 @@ public class SaveManager : MonoBehaviour
         }
 
         DialogueFlags.ImportJson(d.dialogueFlagsJson);
+
+        OnDataApplied?.Invoke();
     }
 
     private SaveData CaptureCurrent()

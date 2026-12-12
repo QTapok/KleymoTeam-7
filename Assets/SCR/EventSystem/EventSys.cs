@@ -8,8 +8,6 @@ public class EventSys : MonoBehaviour
 
     [Header("Все ивенты в игре")]
     [SerializeField] private GameEvent[] allEvents;
-
-
     private readonly HashSet<string> triggeredToday = new HashSet<string>();
 
     private void Awake()
@@ -130,6 +128,10 @@ public class EventSys : MonoBehaviour
         }
     }
 
-    private bool IsPlayerAt(string locationName) => true;
-    private int GetWill() => 50;
+    private bool IsPlayerAt(string locationName)
+    {
+        if (LocationManager.Instance == null || LocationManager.Instance.Current == null) return false;
+        return LocationManager.Instance.Current.id == locationName;
+    }
+    private int GetWill() => PlayerStats.Will;
 }

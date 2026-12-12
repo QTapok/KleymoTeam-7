@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: ItemDatabase
   m_EditorClassIdentifier: Assembly-CSharp::ItemDataBase
   items:
-  - {fileID: 11400000, guid: 607fbcbd2161a72489df35239310b41f, type: 2}
-  - {fileID: 11400000, guid: 9f445b7c723f48b44aa5a085b35d4e11, type: 2}
   - {fileID: 11400000, guid: fcb968267cc7c294ea32389f0e269454, type: 2}
-  - {fileID: 11400000, guid: 4f2daeceddba197448dcaf6454a9a66f, type: 2}
   - {fileID: 11400000, guid: ba189f1e6d39fd945a2d5dc33e045bcf, type: 2}
+  - {fileID: 11400000, guid: 4f2daeceddba197448dcaf6454a9a66f, type: 2}
   - {fileID: 11400000, guid: c2d52d35035084440bc87e46bf903f5e, type: 2}
+  - {fileID: 11400000, guid: 9f445b7c723f48b44aa5a085b35d4e11, type: 2}
+  - {fileID: 11400000, guid: 607fbcbd2161a72489df35239310b41f, type: 2}

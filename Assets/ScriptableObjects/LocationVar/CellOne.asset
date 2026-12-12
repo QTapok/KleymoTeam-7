@@ -16,4 +16,4 @@ MonoBehaviour:
   variants:
   - {fileID: 6212986896235944462, guid: 9f19b749f05bdb544bb7cd6d9a1c716b, type: 3}
   - {fileID: 4535196608479712561, guid: a8035b08e2ce6644baa74c5e8a64ff0a, type: 3}
-  allowRepeatIfOnlyOne: 1
+  allowRepeatIfOnlyOne: 0

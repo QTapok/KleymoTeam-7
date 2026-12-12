@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9b4cd2dc1f556224e97802959acf5799, type: 3}
   m_Name: ChessCraft
   m_EditorClassIdentifier: Assembly-CSharp::CraftRecipe
+  recipeId: Chess
   inputA: {fileID: 11400000, guid: 9f445b7c723f48b44aa5a085b35d4e11, type: 2}
   inputB: {fileID: 11400000, guid: c2d52d35035084440bc87e46bf903f5e, type: 2}
   result: {fileID: 11400000, guid: 607fbcbd2161a72489df35239310b41f, type: 2}

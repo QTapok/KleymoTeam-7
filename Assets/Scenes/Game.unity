@@ -3698,6 +3698,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 43f20020072cc114c853bad02bbea04d, type: 2}
   - {fileID: 11400000, guid: 2b2620cb2d603a24da2019a29a2064a8, type: 2}
   - {fileID: 11400000, guid: 2c1df65d66081ef4fbfab9bea7af6328, type: 2}
+  - {fileID: 11400000, guid: 2524e666fccbef742a45b9df6c6afa50, type: 2}
+  - {fileID: 11400000, guid: cb72c0f19f2901846937e5ec76fea9c8, type: 2}
   locationsRoot: {fileID: 1157733961}
   startLocationId: CellOne
 --- !u!1 &1118086840
@@ -5790,6 +5792,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CraftingDatabase
   recipes:
   - {fileID: 11400000, guid: e82e31c44eb18e54ea57df3561b29973, type: 2}
+  - {fileID: 11400000, guid: 65afd903cfc94a8498164fb700934423, type: 2}
 --- !u!114 &1759632503
 MonoBehaviour:
   m_ObjectHideFlags: 0

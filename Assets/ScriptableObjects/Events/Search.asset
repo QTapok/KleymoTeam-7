@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8fd10dc3cd0f60845bdace178825fa78, type: 3}
-  m_Name: EventOne
+  m_Name: Search
   m_EditorClassIdentifier: Assembly-CSharp::GameEvent
   id: 1
   displayName: "\u041E\u0431\u044B\u0441\u043A"
@@ -27,3 +27,6 @@ MonoBehaviour:
   itemId: 
   valueDelta: -10
   customParam: 
+  requiredWallId: tunnel_wall
+  requireWallCovered: 1
+  requiredMinStage: 0

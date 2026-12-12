@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c8a4034e589081439079bad44659706, type: 3}
   m_Name: Water
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  id: 6
+  id: 3
   title: Water
   description: "\u041A\u0440\u0443\u0436\u043A\u0430 \u0432\u043E\u0434\u044B"
   icon: {fileID: 6049605792901559095, guid: 989ff344775330e4db401f5571e99d5a, type: 3}
+  unlockRecipes: []

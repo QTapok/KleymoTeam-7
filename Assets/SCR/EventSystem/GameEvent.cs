@@ -41,6 +41,15 @@ public class GameEvent : ScriptableObject
 
     public string customParam;
 
+    [Header("ѕроверка стены")]
+    [Tooltip("ID стены дл€ проверки")]
+    public string requiredWallId;
+
+    [Tooltip("“ребуетс€ ли, чтобы стена была закрыта плакатом?")]
+    public bool requireWallCovered;
+
+    [Tooltip("ћинимальный этап стены дл€ срабатывани€")]
+    public int requiredMinStage;
 }
 public enum EventTrigger
 {
